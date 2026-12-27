@@ -1,0 +1,17 @@
+[package]
+name = "invalru-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "invalru"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+invalru-core = { path = "../../crates/invalru-core" }
+
+[lints]
+workspace = true
